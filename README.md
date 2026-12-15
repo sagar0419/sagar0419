@@ -1,7 +1,7 @@
 <p align="right"> <img src="https://komarev.com/ghpvc/?username=sagar0419&label=Profile%20views&color=0e75b6&style=flat" alt="sagar0419" /> </p>
 
 # Hola!!!, 👋🏻 I am Sagar Parmar.
-👨🏻‍💼 A Senior Site Reliability Engineering / GPU & AI Infrastructure Engineer with 10 years of experience in monitoring, automating workflows, optimizing infrastructure, and driving reliability at scale across cloud environments.
+👨🏻‍💼 Senior Site Reliability Engineer and GPU & AI Infrastructure Engineer with 10 years of experience designing, automating, and operating reliable cloud-native platforms, Kubernetes clusters, and GPU infrastructure supporting AI/ML workloads.
 
 - ✨ Areas of interests: -
   - Platform Engineering
@@ -12,6 +12,15 @@
   - Observability & Monitoring.
   - Automation (Ansible, Terraform).
   - AI/ML Infrastructure.
+
+- ֎ GPU & AI Infrastructure: -
+  - NVIDIA GPU Infrastructure
+  - Kubernetes GPU Orchestration
+  - Volcano Scheduler
+  - GPU Sharing and Resource Optimization
+  - GPU Monitoring and Observability
+  - LLM Inference Infrastructure
+  - Distributed AI/ML Workloads
   
 - 👀 Focusing on: -
   - Zero Down time Infra.
