@@ -1,7 +1,7 @@
 <p align="right"> <img src="https://komarev.com/ghpvc/?username=sagar0419&label=Profile%20views&color=0e75b6&style=flat" alt="sagar0419" /> </p>
 
 # Hola!!!, 👋🏻 I am Sagar Parmar.
-👨🏻‍💼 A Senior Site Reliability Engineering / DevOps Consultant with 8+ years of experience in monitoring, automating workflows, optimizing infrastructure, and driving reliability at scale across cloud environments.
+👨🏻‍💼 A Senior Site Reliability Engineering / GPU & AI Infrastructure Engineer with 10 years of experience in monitoring, automating workflows, optimizing infrastructure, and driving reliability at scale across cloud environments.
 
 - ✨ Areas of interests: -
   - Platform Engineering
@@ -11,12 +11,16 @@
   - Helm & Kustomize.
   - Observability & Monitoring.
   - Automation (Ansible, Terraform).
+  - AI/ML Infrastructure.
   
 - 👀 Focusing on: -
   - Zero Down time Infra.
   - Automation.
-  - Self Healing Infra.
   - Observability stack.
+  - GPU Orchestration and Scheduling.
+  - LLM Inference Infrastructure.
+  - GPU Observability
+  - Distributed AI Training
 
 - 🌱 I’m currently learning
   - <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" width="25" height="25"/> Golang.
