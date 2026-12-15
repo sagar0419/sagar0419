@@ -30,6 +30,7 @@
     <td width="50%" valign="top">
       <h3><a href="https://github.com/sagar0419/tritonServerPoc">tritonServerPoc</a></h3>
       POC of serving models with NVIDIA Triton Inference Server.
+      <a href="https://sagar-parmar.medium.com/serving-resnet-50-on-kubernetes-with-triton-how-dynamic-batching-delivered-more-throughput-a21d100fe12a">📖 Read the blog</a>
     </td>
   </tr>
   <tr>
